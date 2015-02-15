@@ -16,8 +16,8 @@ Key topics in the half-day tutorial will include:
 * Flexible, name-based, port networks
 * Split functional / timing models
 * Detailed description of a sample model, including mechanisms for time-multiplexing both core models and on-chip network models
-* The [[leap:|LEAP]] virtual platform
-* Model configuration using [[awb:|AWB]] (Architect's Workbench)
+* The [[LEAP|leap:]] virtual platform
+* Model configuration using [[AWB|awb:]] (Architect's Workbench)
 
 document#19
 
