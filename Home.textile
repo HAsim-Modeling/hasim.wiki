@@ -2,11 +2,8 @@ h1. HAsim
 
 HAsim is a project to build a hybrid software/hardware(FPGA) performance modeling infrastructure. It is built on top of the [[LEAP|https://github.com/LEAP-Core/leap/wiki/]] environment, which is in turn based on the [[AWB|https://github.com/AWB-Tools/awb/wiki//]] modular plug-n-play build system.
 
-HAsim provides a variety of abstractions useful for building performance models, such as A-ports for modeling time. These are described in a set of papers:
+h2. Publications
 
-* document#6
-* document#7 - trading model speed for FPGA area
+HAsim provides a variety of abstractions useful for building performance models, such as A-ports for modeling time. These are described in a set of [[papers|Papers]] and [[talks|Talks]].
 
-Papers are also available describing describing the [[LEAP operating system services|https://github.com/LEAP-Core/leap/wiki/]] for FPGAs.
-
-[[HAsim Tutorial (ISCA 2013)]]
+Papers are also available describing describing the [[LEAP operating system services|http://www.leap-fpga.org/]] for FPGAs.
