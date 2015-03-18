@@ -12,7 +12,7 @@ HAsim (Hardware-based Architecture Simulator) is not a single model.  It is an o
 
 Key topics in the half-day tutorial will include:
 
-* document#6, independent of FPGA clocks
+* [[Tracking simulated time with HAsim A-Ports|docs/papers/200909-TRETS-APorts.pdf]], independent of FPGA clocks
 * Flexible, name-based, port networks
 * Split functional / timing models
 * Detailed description of a sample model, including mechanisms for time-multiplexing both core models and on-chip network models
