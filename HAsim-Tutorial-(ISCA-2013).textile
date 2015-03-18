@@ -19,7 +19,12 @@ Key topics in the half-day tutorial will include:
 * The [[LEAP|https://github.com/LEAP-Core/leap/wiki/]] virtual platform
 * Model configuration using [[AWB|https://github.com/AWB-Tools/awb/wiki//]] (Architect's Workbench)
 
-document#19
+Tutorial slides:
+
+* [[Introduction and motivation|docs/talks/201306-HAsim-ISCA/201306-HAsim-ISCA-01-Intro.pptx]]
+* [[Functional models and basic timing model structure|docs/talks/201306-HAsim-ISCA/201306-HAsim-ISCA-02-BasicModels.pptx]]
+* [[Multiplexed and multi-core models with on-chip networks|docs/talks/201306-HAsim-ISCA/201306-HAsim-ISCA-03-MulticoreModels.pptx]]
+* [[LEAP infrastructure and AWB|docs/talks/201306-HAsim-ISCA/201306-HAsim-ISCA-04-LEAP.pptx]]
 
 Presenters:
 
